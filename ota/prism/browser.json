@@ -1,0 +1,8 @@
+{
+  "version": "1.4.20",
+  "stable": {
+    "appimage_x86_64": "https://github.com/bitiskola/prism-browser/releases/download/v1.4.20/Prism.Browser-1.4.20.AppImage",
+    "deb_x86_64": "https://github.com/bitiskola/prism-browser/releases/download/v1.4.20/prism-browser_1.4.20_amd64.deb",
+    "exe_x86_64": "https://github.com/bitiskola/prism-browser/releases/download/v1.4.20/Prism.Browser.Setup.1.4.20.exe"
+  }
+}
